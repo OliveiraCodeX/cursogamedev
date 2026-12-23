@@ -1,4 +1,6 @@
-Hey there, I’m Eduardo! 👋
+
+Hey there, I’m Eduardo! 
+
 
 This repository holds my work from my Godot Engine course.
 
