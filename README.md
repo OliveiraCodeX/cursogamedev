@@ -15,3 +15,5 @@ About me
 
 Contact
 📫 eduardo.oliveiraadev@gmail.com
+
+Comitando pela primeira vez por linha de comando
